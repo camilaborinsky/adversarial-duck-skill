@@ -1,21 +1,21 @@
 # Duck Adversarial 🦆
 
-Skill para [Claude Code](https://docs.anthropic.com/en/docs/claude-code) que actúa como devil's advocate técnico cuando estás tomando decisiones de arquitectura o tecnología.
+A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill that acts as a technical devil's advocate when you're making architecture or technology decisions.
 
-En lugar de validar lo que ya decidiste, te hace preguntas incómodas — una a la vez — para que llegues a una decisión bien fundamentada.
+Instead of validating what you've already decided, it asks tough questions — one at a time — so you arrive at a well-reasoned decision.
 
-## Instalación
+## Installation
 
 ```bash
-claude skill add --url https://github.com/TU_USUARIO/adversarial-duck-skill
+claude skill add --url https://github.com/camilaborinsky/adversarial-duck-skill
 ```
 
-## Uso
+## Usage
 
-Simplemente planteá una decisión técnica en tu conversación con Claude Code:
+Simply bring up a technical decision in your conversation with Claude Code:
 
 ```
-Estoy pensando en migrar de REST a GraphQL para nuestra API pública.
+I'm thinking about migrating from REST to GraphQL for our public API.
 ```
 
 ```
@@ -23,28 +23,28 @@ Should I use MongoDB or PostgreSQL for this new service?
 ```
 
 ```
-Quiero reescribir este monolito en microservicios.
+I want to rewrite this monolith into microservices.
 ```
 
-El skill se activa automáticamente cuando detecta que estás evaluando una decisión técnica.
+The skill activates automatically when it detects you're evaluating a technical decision.
 
-## Qué hace
+## What it does
 
-1. Detecta la decisión técnica que estás evaluando.
-2. Te hace **una pregunta a la vez** para desafiar tus suposiciones.
-3. Adapta cada pregunta en base a lo que respondiste.
-4. Después de 5-8 preguntas, genera un **resumen estructurado** con pros/contras, riesgos y una recomendación honesta.
+1. Identifies the technical decision you're evaluating.
+2. Asks you **one question at a time** to challenge your assumptions.
+3. Adapts each question based on your answers.
+4. After 5-8 questions, generates a **structured summary** with pros/cons, risks, and an honest recommendation.
 
-## Qué NO hace
+## What it does NOT do
 
-- No valida prematuramente tu decisión.
-- No bombardea con múltiples preguntas a la vez.
-- No inventa contexto sobre tu stack o equipo — pregunta.
+- Does not prematurely validate your decision.
+- Does not bombard you with multiple questions at once.
+- Does not invent context about your stack or team — it asks.
 
-## Idioma
+## Language
 
-Responde en el mismo idioma que uses. Funciona en español e inglés.
+Responds in the same language you use.
 
-## Licencia
+## License
 
 MIT
